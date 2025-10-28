@@ -1,0 +1,126 @@
+/* Handicrafts Hero Section */
+.handicrafts-hero {
+    background: linear-gradient(135deg, #f97316 0%, #ea580c 50%, #c2410c 100%);
+    color: white;
+    padding: 4rem 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.handicrafts-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg width="60" height="60" xmlns="http://www.w3.org/2000/svg"><path d="M30 0 L30 60 M0 30 L60 30" stroke="white" stroke-width="0.5" opacity="0.1"/></svg>') repeat;
+    animation: floatPattern 15s linear infinite;
+}
+
+@keyframes floatPattern {
+    from { transform: translateY(0); }
+    to { transform: translateY(-60px); }
+}
+
+.handicrafts-hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    position: relative;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    font-weight: 700;
+}
+
+.handicrafts-hero p {
+    font-size: 1.3rem;
+    position: relative;
+    opacity: 0.95;
+}
+
+/* Handicrafts Section */
+.handicrafts-section {
+    padding: 3rem 0 4rem 0;
+}
+
+/* Special styling for handicraft cards */
+.handicrafts-section .product-card {
+    border: 2px solid transparent;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.handicrafts-section .product-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(249, 115, 22, 0.1), transparent);
+    transition: left 0.5s;
+}
+
+.handicrafts-section .product-card:hover::before {
+    left: 100%;
+}
+
+.handicrafts-section .product-card:hover {
+    border-color: #f97316;
+    box-shadow: 0 12px 28px rgba(249, 115, 22, 0.25);
+}
+
+/* Category badge styling for handicrafts */
+.handicrafts-section .product-category {
+    background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+    color: white;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    display: inline-block;
+    margin-bottom: 0.8rem;
+}
+
+/* Price styling */
+.handicrafts-section .product-price {
+    background: linear-gradient(135deg, #f97316, #ea580c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Handicraft image styling */
+.handicrafts-section .product-image {
+    transition: transform 0.5s ease;
+}
+
+.handicrafts-section .product-card:hover .product-image {
+    transform: scale(1.08);
+}
+
+/* Empty state */
+.empty-message {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-top: 2rem;
+}
+
+.empty-message p {
+    font-size: 1.2rem;
+    color: #64748b;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .handicrafts-hero h1 {
+        font-size: 2rem;
+    }
+    
+    .handicrafts-hero p {
+        font-size: 1rem;
+    }
+}

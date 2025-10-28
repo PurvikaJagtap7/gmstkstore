@@ -1,0 +1,45 @@
+{
+"products": [
+    {
+      "id": 1,
+      "name": "Terracotta Elephant Candle Holder",
+      "description": "Handcrafted terracotta elephant figurine with intricate spiral designs, featuring a candle holder on top. Traditional Indian craftsmanship with decorative patterns.",
+      "price": 499,
+      "category": "Home Decor",
+      "image": "images/two(1).jpg"
+    },
+    {
+      "id": 2,
+      "name": "Wooden Ganesha Figurine",
+      "description": "Beautifully carved wooden Lord Ganesha statue with detailed craftsmanship. Features vibrant orange and brown tones with traditional ornamental designs.",
+      "price": 799,
+      "category": "Religious Artifacts",
+       "image": "images/two(2).jpg"
+    },
+    {
+      "id": 3,
+      "name": "Turtle Candle Holder",
+      "description": "Colorful handpainted wooden turtle-shaped candle holder with orange and red accents. Unique decorative piece with green rim detailing.",
+      "price": 599,
+      "category": "Home Decor",
+       "image": "images/two(3).jpg"
+    },
+    {
+      "id": 4,
+      "name": "Large Decorative Bull Figurine",
+      "description": "Traditional Nandi bull statue with ornate decorations, jewelry, and saddle work. Hand-painted in orange and green with intricate detailing. Perfect for festive decor.",
+      "price": 1499,
+      "category": "Religious Artifacts",
+       "image": "images/two(4).jpg"
+    },
+    {
+      "id": 5,
+      "name": "Wooden Tribal Woman Figurine",
+      "description": "Handcarved wooden statue of a woman in traditional attire with turban. Features detailed clothing patterns and seated posture. Natural wood finish with fine craftsmanship.",
+      "price": 699,
+      "category": "Decorative Figurines",
+      "image": "images/two(5).jpg"
+    }
+  ]
+
+}

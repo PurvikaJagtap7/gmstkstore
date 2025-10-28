@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Handicrafts Wishlist - GMSTK Store</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/handicrafts.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">GMSTK Store</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="handicrafts.html">Handicrafts</a></li>
+                    <li><a href="handicrafts-cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+                    <li><a href="handicrafts-wishlist.html">Wishlist (<span id="wishlist-count">0</span>)</a></li>
+                    <li><a href="admin.html" class="admin-link">Admin</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="wishlist-section">
+            <div class="container">
+                <h1>My Handicrafts Wishlist</h1>
+                
+                <div id="wishlist-empty" class="empty-message" style="display: none;">
+                    <p>Your wishlist is empty</p>
+                    <a href="handicrafts.html" class="btn btn-primary">Browse Handicrafts</a>
+                </div>
+
+                <div class="product-grid handicrafts-section" id="wishlist-grid">
+                    <!-- Wishlist items will be loaded dynamically -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 GMSTK Store - Handcrafted with Love ❤️</p>
+        </div>
+    </footer>
+
+    <script src="js/handicrafts-storage.js"></script>
+    <script src="js/handicrafts-wishlist.js"></script>
+</body>
+</html>
